@@ -1664,7 +1664,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jsdom@npm:^29.0.2":
+"jsdom@npm:^29.1.1":
   version: 29.1.1
   resolution: "jsdom@npm:29.1.1"
   dependencies:
@@ -2316,7 +2316,7 @@ __metadata:
     eslint: "npm:^10.17.0"
     eslint-plugin-react-hooks: "npm:^7.1.1"
     gh-pages: "npm:^6.3.0"
-    jsdom: "npm:^29.0.2"
+    jsdom: "npm:^29.1.1"
     prop-types: "npm:^15.8.1"
     react: "npm:^18.1.0"
     react-dom: "npm:^18.1.0"
